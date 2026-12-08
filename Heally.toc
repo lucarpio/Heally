@@ -1,0 +1,24 @@
+## Interface: 16001
+## Title: Heally
+## Notes: Hover click-casting, auto-downrank tiers, smart dispels and buffs for WoW Forever
+## Notes-esES: Click-casting sobre marcos, rangos eficientes automáticos, dispels y buffs inteligentes para WoW Forever
+## Notes-esMX: Click-casting sobre marcos, rangos eficientes automáticos, dispels y buffs inteligentes para WoW Forever
+## Version: 1.0.0
+## Author: Heally
+## IconTexture: Interface\Icons\Spell_Holy_Heal
+## AddonCompartmentFunc: Heally_OnAddonCompartmentClick
+## SavedVariables: HeallyDB
+## SavedVariablesPerCharacter: HeallyCharDB
+
+Core\Compat.lua
+Core\Locale.lua
+Data\Spells.lua
+Core\Database.lua
+Engine\SpellScanner.lua
+Engine\Downrank.lua
+Engine\SmartActions.lua
+Engine\ClickCast.lua
+UI\Tooltip.lua
+UI\MinimapButton.lua
+UI\ConfigFrame.lua
+Core\Init.lua

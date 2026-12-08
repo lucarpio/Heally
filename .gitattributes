@@ -1,0 +1,19 @@
+* text=auto eol=lf
+*.lua text eol=lf
+*.toc text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+*.tga binary
+*.blp binary
+*.png binary
+*.ogg binary
+*.mp3 binary
+*.wav binary
+*.ttf binary
+
+.gitignore export-ignore
+.gitattributes export-ignore
+.github export-ignore
